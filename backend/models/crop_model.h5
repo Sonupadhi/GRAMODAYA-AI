@@ -1,0 +1,4 @@
+# Placeholder for Crop Disease Detection Model
+# This is a .h5 file placeholder. In production, replace with actual trained TensorFlow model.
+# To train: Use PlantVillage dataset and MobileNetV2 architecture.
+# Example training script in scripts/train_model.py

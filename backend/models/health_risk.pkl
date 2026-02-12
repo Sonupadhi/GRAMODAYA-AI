@@ -1,0 +1,4 @@
+# Placeholder for Health Risk Assessment Model
+# This is a .pkl file placeholder. In production, replace with actual trained scikit-learn or similar model.
+# Model could be a simple classifier based on symptoms.
+# Example: LogisticRegression trained on symptom data.

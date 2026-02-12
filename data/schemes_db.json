@@ -1,0 +1,20 @@
+[
+    {
+        "name": "PM-Kisan",
+        "description": "Pradhan Mantri Kisan Samman Nidhi provides income support to farmers. Eligible farmers receive ₹6000 annually in three installments.",
+        "eligibility": "Small and marginal farmers with landholding up to 2 hectares.",
+        "benefits": "₹2000 per installment, direct bank transfer."
+    },
+    {
+        "name": "Ayushman Bharat",
+        "description": "National Health Protection Scheme provides health insurance coverage up to ₹5 lakh per family per year.",
+        "eligibility": "Families identified in Socio-Economic Caste Census (SECC) database.",
+        "benefits": "Cashless treatment at empaneled hospitals for secondary and tertiary care."
+    },
+    {
+        "name": "MGNREGA",
+        "description": "Mahatma Gandhi National Rural Employment Guarantee Act provides 100 days of guaranteed wage employment.",
+        "eligibility": "Rural households willing to do unskilled manual work.",
+        "benefits": "₹202 per day wage, work within 5 km radius."
+    }
+]
